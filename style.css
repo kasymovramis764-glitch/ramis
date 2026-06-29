@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+    background: radial-gradient(circle at top left, #f3fbf9 0%, #ffffff 40%),
+                radial-gradient(circle at top right, #f2faf9 0%, #ffffff 40%);
+    color: #232323;
+    overflow-x: hidden;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 80px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+    color: #801d24;
+    font-family: 'Georgia', serif;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #232323;
+    font-size: 13px;
+    font-weight: 600;
+    margin: 0 20px;
+    letter-spacing: 0.5px;
+}
+
+.nav a.active {
+    border-bottom: 2px solid #232323;
+    padding-bottom: 4px;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.login-btn {
+    text-decoration: none;
+    color: #232323;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #801d24;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 25px;
+    text-align: center;
+    transition: opacity 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.btn-small {
+    padding: 12px 24px;
+    font-size: 13px;
+}
+
+.btn-large {
+    padding: 16px 40px;
+    font-size: 15px;
+    border-radius: 30px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 80px;
+    max-width: 1440px;
+    margin: 0 auto;
+    min-height: calc(100vh - 110px);
+}
+
+.hero-content {
+    max-width: 540px;
+}
+
+.sub-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #7c7c7c;
+    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 30px;
+}
+
+.hero-content h1 {
+    font-family: 'Georgia', serif;
+    font-size: 64px;
+    line-height: 1.1;
+    color: #1e2631;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+.description {
+    font-size: 20px;
+    color: #4a4a4a;
+    line-height: 1.5;
+    margin-bottom: 40px;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+@media (max-width: 992px) {
+    .header { padding: 20px 40px; }
+    .hero { flex-direction: column; text-align: center; padding: 40px 20px; }
+    .hero-image { justify-content: center; margin-top: 40px; }
+    .nav { display: none; }
+    .hero-content h1 { font-size: 44px; }
+}
